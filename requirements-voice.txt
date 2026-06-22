@@ -1,0 +1,23 @@
+# ============================================================
+# ERP Co-Pilot — VOICE / AI requirements (Phase C: STT + TTS + memory)
+# HEAVY packages (torch etc). Install AFTER core is working:
+#     pip install -r requirements-voice.txt
+# Note: Kokoro TTS needs `espeak-ng` installed on the OS separately.
+# ============================================================
+
+-r requirements.txt
+
+# --- Speech-to-Text ---
+faster-whisper>=1.0
+
+# --- Vector DB + Embeddings (memory) ---
+chromadb>=0.5
+sentence-transformers>=3.0
+
+# --- Text-to-Speech ---
+kokoro>=0.7            # multilingual neural TTS
+soundfile>=0.12
+numpy>=1.26
+
+# --- Audio I/O ---
+sounddevice>=0.4

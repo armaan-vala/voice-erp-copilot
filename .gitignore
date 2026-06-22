@@ -1,0 +1,40 @@
+# Secrets
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# ML model caches
+models/
+.cache/
+*.onnx
+
+# Node / frontend build
+node_modules/
+frontend-react/dist/
+npm-debug.log*
+yarn-error.log*
+
+# Generated audio (keep dataset under data/)
+/*.wav
+/*.mp3
+
+# Tooling / editor
+.claude/
+.DS_Store
+.vscode/
+.idea/

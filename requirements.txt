@@ -1,0 +1,25 @@
+# ============================================================
+# ERP Co-Pilot — CORE requirements (Phase A + B: data + backend + LLM)
+# Python 3.11  |  Install:  pip install -r requirements.txt
+# ============================================================
+
+# --- Web backend ---
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+
+# --- Config / settings ---
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.0
+
+# --- Data / database ---
+pandas>=2.2
+SQLAlchemy>=2.0
+
+# --- LLM (Groq) ---
+groq>=0.11
+
+# --- Utilities ---
+python-dateutil>=2.9
+tabulate>=0.9
