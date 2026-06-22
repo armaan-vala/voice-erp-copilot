@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Brand,Category,Sub_Category,Size,Unit,Purchase_Price,Selling_Price,Margin_Percent,HSN_Code,Status
+P0001,Havells House Wire 6.0 sqmm,Havells,Wire,House Wire,6.0 sqmm,Coil,1626.35,1832.9,12.7,85444900,Active
+P0002,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,297.77,343.92,15.5,85365090,Active
+P0003,Polycab LED Light 9W,Polycab,Lighting,LED Light,9W,Piece,643.69,820.7,27.5,94054090,Active
+P0004,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,218.07,248.82,14.1,39172390,Active
+P0005,Havells Fan Decorative,Havells,Appliance,Fan,Decorative,Piece,1299.83,1554.6,19.6,85044090,Active
+P0006,Polycab House Wire 1.5 sqmm,Polycab,Wire,House Wire,1.5 sqmm,Coil,3658.61,4287.89,17.2,85444900,Active
+P0007,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,468.04,564.92,20.7,85365090,Active
+P0008,KEI Armoured Cable 3.5C x 50,KEI,Cable,Armoured Cable,3.5C x 50,Meter,599.2,680.69,13.6,85444900,Discontinued
+P0009,Polycab Armoured Cable 3.5C x 25,Polycab,Cable,Armoured Cable,3.5C x 25,Meter,829.91,953.57,14.9,85444900,Active
+P0010,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,1964.14,2209.66,12.5,85444900,Active
+P0011,V-Guard Stabilizer 4kVA,V-Guard,Appliance,Stabilizer,4kVA,Piece,3210.13,3537.56,10.2,85044090,Active
+P0012,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,3176.43,3697.36,16.4,85044090,Active
+P0013,Havells House Wire 1.0 sqmm,Havells,Wire,House Wire,1.0 sqmm,Coil,3567.4,4270.18,19.7,85444900,Active
+P0014,Polycab LED Light 18W,Polycab,Lighting,LED Light,18W,Piece,281.13,348.6,24.0,94054090,Active
+P0015,Havells MCB 32A DP,Havells,Protection,MCB,32A DP,Piece,195.17,237.52,21.7,85362000,Active
+P0016,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,475.38,568.08,19.5,94054090,Active
+P0017,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,3706.92,4144.34,11.8,85444900,Active
+P0018,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,206.22,255.51,23.9,85365090,Active
+P0019,Polycab LED Light 9W,Polycab,Lighting,LED Light,9W,Piece,767.49,904.1,17.8,94054090,Active
+P0020,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,1610.38,1797.18,11.6,85044090,Discontinued
+P0021,Havells Fan 1400mm,Havells,Appliance,Fan,1400mm,Piece,2092.28,2324.52,11.1,85044090,Active
+P0022,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,285.1,316.46,11.0,85444900,Active
+P0023,V-Guard Stabilizer 4kVA,V-Guard,Appliance,Stabilizer,4kVA,Piece,3176.52,3570.41,12.4,85044090,Active
+P0024,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,855.63,1031.03,20.5,85444900,Active
+P0025,Polycab Fan 1200mm,Polycab,Appliance,Fan,1200mm,Piece,3150.47,3632.49,15.3,85044090,Active
+P0026,Havells Switch & Socket 16A,Havells,Accessories,Switch & Socket,16A,Piece,152.95,195.93,28.1,85365090,Active
+P0027,Polycab LED Light 12W,Polycab,Lighting,LED Light,12W,Piece,801.47,981.0,22.4,94054090,Active
+P0028,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,94.54,108.63,14.9,39172390,Discontinued
+P0029,Finolex Flexible Cable 2 core 1.5,Finolex,Cable,Flexible Cable,2 core 1.5,Coil,1297.56,1488.3,14.7,85444900,Active
+P0030,RR Kabel Flexible Cable 2 core 1.5,RR Kabel,Cable,Flexible Cable,2 core 1.5,Coil,3779.27,4213.89,11.5,85444900,Active
+P0031,Finolex Conduit Pipe 25mm,Finolex,Conduit,Conduit Pipe,25mm,Piece,212.62,266.41,25.3,39172390,Active
+P0032,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,1903.05,2182.8,14.7,85044090,Active
+P0033,Havells House Wire 0.75 sqmm,Havells,Wire,House Wire,0.75 sqmm,Coil,2079.31,2372.49,14.1,85444900,Active
+P0034,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,3412.24,3849.01,12.8,85444900,Active
+P0035,Polycab House Wire 2.5 sqmm,Polycab,Wire,House Wire,2.5 sqmm,Coil,3518.48,4232.73,20.3,85444900,Active
+P0036,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,466.2,600.93,28.9,85365090,Active
+P0037,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,1430.93,1631.26,14.0,85044090,Discontinued
+P0038,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,243.83,304.79,25.0,39172390,Active
+P0039,Havells Switch & Socket 2 Module,Havells,Accessories,Switch & Socket,2 Module,Piece,103.88,124.14,19.5,85365090,Active
+P0040,Finolex House Wire 6.0 sqmm,Finolex,Wire,House Wire,6.0 sqmm,Coil,1763.3,1950.21,10.6,85444900,Active
+P0041,RR Kabel House Wire 0.75 sqmm,RR Kabel,Wire,House Wire,0.75 sqmm,Coil,4060.77,4507.45,11.0,85444900,Active
+P0042,Finolex Flexible Cable 3 core 2.5,Finolex,Cable,Flexible Cable,3 core 2.5,Coil,1571.37,1838.5,17.0,85444900,Active
+P0043,Finolex House Wire 2.5 sqmm,Finolex,Wire,House Wire,2.5 sqmm,Coil,2983.67,3484.93,16.8,85444900,Active
+P0044,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,1592.93,1777.71,11.6,85444900,Active
+P0045,Anchor Switch & Socket 6A,Anchor,Accessories,Switch & Socket,6A,Piece,238.94,310.62,30.0,85365090,Active
+P0046,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,2385.12,2800.13,17.4,85444900,Active
+P0047,RR Kabel Flexible Cable 3 core 1.5,RR Kabel,Cable,Flexible Cable,3 core 1.5,Coil,1783.38,2077.64,16.5,85444900,Active
+P0048,Finolex House Wire 6.0 sqmm,Finolex,Wire,House Wire,6.0 sqmm,Coil,3550.72,4033.62,13.6,85444900,Active
+P0049,V-Guard House Wire 1.5 sqmm,V-Guard,Wire,House Wire,1.5 sqmm,Coil,1059.77,1179.52,11.3,85444900,Active
+P0050,Anchor MCB 32A DP,Anchor,Protection,MCB,32A DP,Piece,234.19,281.5,20.2,85362000,Active
+P0051,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,2901.71,3482.05,20.0,85444900,Discontinued
+P0052,Anchor MCB 32A DP,Anchor,Protection,MCB,32A DP,Piece,208.57,245.49,17.7,85362000,Active
+P0053,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,4004.93,4737.83,18.3,85444900,Active
+P0054,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,578.6,644.56,11.4,85444900,Discontinued
+P0055,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,128.48,152.51,18.7,85365090,Active
+P0056,KEI Flexible Cable 3 core 4.0,KEI,Cable,Flexible Cable,3 core 4.0,Coil,5097.07,5978.86,17.3,85444900,Active
+P0057,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,1038.8,1200.85,15.6,85444900,Active
+P0058,V-Guard Stabilizer Digital,V-Guard,Appliance,Stabilizer,Digital,Piece,3875.47,4297.9,10.9,85044090,Active
+P0059,Polycab House Wire 2.5 sqmm,Polycab,Wire,House Wire,2.5 sqmm,Coil,1439.64,1724.69,19.8,85444900,Active
+P0060,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,124.44,142.48,14.5,85362000,Active
+P0061,RR Kabel Flexible Cable 3 core 1.5,RR Kabel,Cable,Flexible Cable,3 core 1.5,Coil,4492.3,5058.33,12.6,85444900,Active
+P0062,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,3763.49,4256.51,13.1,85444900,Active
+P0063,Legrand Switch & Socket 6A,Legrand,Accessories,Switch & Socket,6A,Piece,300.47,361.16,20.2,85365090,Active
+P0064,Anchor Switch & Socket 2 Module,Anchor,Accessories,Switch & Socket,2 Module,Piece,435.28,513.2,17.9,85365090,Discontinued
+P0065,Anchor MCB 32A DP,Anchor,Protection,MCB,32A DP,Piece,373.09,463.75,24.3,85362000,Active
+P0066,Havells House Wire 6.0 sqmm,Havells,Wire,House Wire,6.0 sqmm,Coil,3845.17,4464.24,16.1,85444900,Active
+P0067,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,1101.87,1267.15,15.0,85444900,Active
+P0068,Havells MCB 63A DP,Havells,Protection,MCB,63A DP,Piece,457.15,536.24,17.3,85362000,Active
+P0069,Anchor MCB 40A DP,Anchor,Protection,MCB,40A DP,Piece,589.31,706.58,19.9,85362000,Active
+P0070,Anchor MCB 63A DP,Anchor,Protection,MCB,63A DP,Piece,398.64,493.12,23.7,85362000,Active
+P0071,Polycab House Wire 1.5 sqmm,Polycab,Wire,House Wire,1.5 sqmm,Coil,2479.85,2916.3,17.6,85444900,Active
+P0072,KEI House Wire 6.0 sqmm,KEI,Wire,House Wire,6.0 sqmm,Coil,1751.99,2097.13,19.7,85444900,Active
+P0073,Polycab Fan 1200mm,Polycab,Appliance,Fan,1200mm,Piece,1974.69,2347.91,18.9,85044090,Active
+P0074,Havells LED Light Panel 15W,Havells,Lighting,LED Light,Panel 15W,Piece,475.64,563.16,18.4,94054090,Active
+P0075,RR Kabel House Wire 2.5 sqmm,RR Kabel,Wire,House Wire,2.5 sqmm,Coil,1426.89,1706.56,19.6,85444900,Active
+P0076,Finolex Flexible Cable 2 core 1.5,Finolex,Cable,Flexible Cable,2 core 1.5,Coil,3456.19,4016.09,16.2,85444900,Active
+P0077,Legrand MCB 40A DP,Legrand,Protection,MCB,40A DP,Piece,483.72,587.24,21.4,85362000,Active
+P0078,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,864.68,984.87,13.9,85444900,Active
+P0079,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,5188.56,5899.39,13.7,85444900,Active
+P0080,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,139.35,167.22,20.0,85365090,Active
+P0081,Polycab Flexible Cable 2 core 2.5,Polycab,Cable,Flexible Cable,2 core 2.5,Coil,3045.0,3361.68,10.4,85444900,Active
+P0082,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,2304.03,2550.56,10.7,85444900,Active
+P0083,Anchor Switch & Socket 4 Module,Anchor,Accessories,Switch & Socket,4 Module,Piece,204.27,235.11,15.1,85365090,Active
+P0084,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,837.42,1044.26,24.7,94054090,Active
+P0085,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,3340.68,3651.36,9.3,85444900,Active
+P0086,Havells LED Light 12W,Havells,Lighting,LED Light,12W,Piece,934.13,1220.91,30.7,94054090,Active
+P0087,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,58.47,70.16,20.0,39172390,Active
+P0088,Polycab Armoured Cable 4C x 6,Polycab,Cable,Armoured Cable,4C x 6,Meter,391.7,437.14,11.6,85444900,Active
+P0089,RR Kabel Flexible Cable 3 core 2.5,RR Kabel,Cable,Flexible Cable,3 core 2.5,Coil,2312.72,2537.05,9.7,85444900,Discontinued
+P0090,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,659.62,753.29,14.2,85444900,Active
+P0091,Havells MCB 16A SP,Havells,Protection,MCB,16A SP,Piece,621.93,746.94,20.1,85362000,Active
+P0092,Finolex House Wire 4.0 sqmm,Finolex,Wire,House Wire,4.0 sqmm,Coil,4014.54,4640.81,15.6,85444900,Active
+P0093,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,464.3,541.37,16.6,85365090,Discontinued
+P0094,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,247.12,288.64,16.8,39172390,Active
+P0095,KEI House Wire 0.75 sqmm,KEI,Wire,House Wire,0.75 sqmm,Coil,3125.04,3550.05,13.6,85444900,Active
+P0096,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,408.18,454.71,11.4,85444900,Active
+P0097,Finolex Armoured Cable 3.5C x 25,Finolex,Cable,Armoured Cable,3.5C x 25,Meter,825.15,945.62,14.6,85444900,Active
+P0098,Goldmedal LED Light Panel 15W,Goldmedal,Lighting,LED Light,Panel 15W,Piece,795.6,978.59,23.0,94054090,Active
+P0099,Goldmedal MCB 63A DP,Goldmedal,Protection,MCB,63A DP,Piece,603.0,717.57,19.0,85362000,Active
+P0100,Anchor House Wire 1.5 sqmm,Anchor,Wire,House Wire,1.5 sqmm,Coil,3673.58,4408.3,20.0,85444900,Active
+P0101,RR Kabel House Wire 2.5 sqmm,RR Kabel,Wire,House Wire,2.5 sqmm,Coil,2672.97,3154.1,18.0,85444900,Active
+P0102,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,524.67,581.33,10.8,85444900,Active
+P0103,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,686.04,832.85,21.4,85444900,Active
+P0104,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,848.49,1077.58,27.0,94054090,Active
+P0105,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,1694.54,1947.03,14.9,85444900,Active
+P0106,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,2195.31,2489.48,13.4,85044090,Active
+P0107,Finolex Armoured Cable 4C x 6,Finolex,Cable,Armoured Cable,4C x 6,Meter,344.86,379.35,10.0,85444900,Active
+P0108,Polycab House Wire 6.0 sqmm,Polycab,Wire,House Wire,6.0 sqmm,Coil,2552.32,3039.81,19.1,85444900,Active
+P0109,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,2580.32,3091.22,19.8,85044090,Active
+P0110,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,166.83,200.86,20.4,85365090,Active
+P0111,Havells MCB 32A DP,Havells,Protection,MCB,32A DP,Piece,137.76,155.26,12.7,85362000,Active
+P0112,V-Guard Stabilizer 5kVA,V-Guard,Appliance,Stabilizer,5kVA,Piece,1538.54,1678.55,9.1,85044090,Active
+P0113,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,921.36,1013.5,10.0,85444900,Active
+P0114,Polycab House Wire 2.5 sqmm,Polycab,Wire,House Wire,2.5 sqmm,Coil,2395.7,2800.57,16.9,85444900,Active
+P0115,Polycab LED Light 18W,Polycab,Lighting,LED Light,18W,Piece,148.59,178.31,20.0,94054090,Active
+P0116,Anchor MCB 63A DP,Anchor,Protection,MCB,63A DP,Piece,342.03,423.43,23.8,85362000,Active
+P0117,Finolex Conduit Pipe 32mm,Finolex,Conduit,Conduit Pipe,32mm,Piece,165.1,189.53,14.8,39172390,Active
+P0118,Polycab Flexible Cable 2 core 2.5,Polycab,Cable,Flexible Cable,2 core 2.5,Coil,2382.02,2613.08,9.7,85444900,Active
+P0119,Finolex Flexible Cable 2 core 1.5,Finolex,Cable,Flexible Cable,2 core 1.5,Coil,3187.7,3672.23,15.2,85444900,Active
+P0120,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,703.48,785.08,11.6,85444900,Active
+P0121,V-Guard Stabilizer Digital,V-Guard,Appliance,Stabilizer,Digital,Piece,3381.9,3906.09,15.5,85044090,Active
+P0122,Finolex Flexible Cable 3 core 1.5,Finolex,Cable,Flexible Cable,3 core 1.5,Coil,5529.13,6059.93,9.6,85444900,Active
+P0123,Anchor House Wire 2.5 sqmm,Anchor,Wire,House Wire,2.5 sqmm,Coil,1091.46,1291.2,18.3,85444900,Active
+P0124,V-Guard Stabilizer Digital,V-Guard,Appliance,Stabilizer,Digital,Piece,2829.52,3101.15,9.6,85044090,Discontinued
+P0125,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,1538.81,1709.62,11.1,85444900,Active
+P0126,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,909.15,1054.61,16.0,85444900,Active
+P0127,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,244.37,304.97,24.8,85365090,Active
+P0128,Polycab LED Light Panel 15W,Polycab,Lighting,LED Light,Panel 15W,Piece,720.18,892.3,23.9,94054090,Active
+P0129,Anchor House Wire 1.5 sqmm,Anchor,Wire,House Wire,1.5 sqmm,Coil,3028.97,3643.85,20.3,85444900,Active
+P0130,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,2780.52,3211.5,15.5,85044090,Active
+P0131,Anchor House Wire 0.75 sqmm,Anchor,Wire,House Wire,0.75 sqmm,Coil,4094.16,4704.19,14.9,85444900,Active
+P0132,Legrand MCB 40A DP,Legrand,Protection,MCB,40A DP,Piece,143.06,169.81,18.7,85362000,Active
+P0133,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,84.78,103.18,21.7,39172390,Active
+P0134,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,46.35,56.92,22.8,39172390,Active
+P0135,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,2192.57,2431.56,10.9,85044090,Active
+P0136,RR Kabel Flexible Cable 2 core 1.5,RR Kabel,Cable,Flexible Cable,2 core 1.5,Coil,4527.17,4998.0,10.4,85444900,Active
+P0137,Anchor House Wire 2.5 sqmm,Anchor,Wire,House Wire,2.5 sqmm,Coil,3613.27,4400.96,21.8,85444900,Active
+P0138,Finolex Conduit Pipe 25mm,Finolex,Conduit,Conduit Pipe,25mm,Piece,242.81,294.04,21.1,39172390,Active
+P0139,RR Kabel Flexible Cable 3 core 2.5,RR Kabel,Cable,Flexible Cable,3 core 2.5,Coil,2803.3,3254.63,16.1,85444900,Active
+P0140,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,601.34,681.32,13.3,85444900,Active
+P0141,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,113.14,141.09,24.7,39172390,Active
+P0142,V-Guard House Wire 6.0 sqmm,V-Guard,Wire,House Wire,6.0 sqmm,Coil,1497.76,1716.43,14.6,85444900,Active
+P0143,Anchor House Wire 6.0 sqmm,Anchor,Wire,House Wire,6.0 sqmm,Coil,2329.07,2818.17,21.0,85444900,Active
+P0144,Legrand Switch & Socket 2 Module,Legrand,Accessories,Switch & Socket,2 Module,Piece,464.35,542.83,16.9,85365090,Active
+P0145,Anchor Switch & Socket 2 Module,Anchor,Accessories,Switch & Socket,2 Module,Piece,79.37,102.15,28.7,85365090,Discontinued
+P0146,Polycab Flexible Cable 2 core 1.5,Polycab,Cable,Flexible Cable,2 core 1.5,Coil,3529.15,4153.81,17.7,85444900,Active
+P0147,Havells House Wire 1.5 sqmm,Havells,Wire,House Wire,1.5 sqmm,Coil,3675.81,4422.0,20.3,85444900,Active
+P0148,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,175.84,206.26,17.3,39172390,Active
+P0149,Anchor MCB 6A SP,Anchor,Protection,MCB,6A SP,Piece,374.72,424.56,13.3,85362000,Active
+P0150,RR Kabel Flexible Cable 2 core 2.5,RR Kabel,Cable,Flexible Cable,2 core 2.5,Coil,4786.41,5604.89,17.1,85444900,Discontinued
+P0151,KEI Flexible Cable 3 core 1.5,KEI,Cable,Flexible Cable,3 core 1.5,Coil,2999.11,3308.02,10.3,85444900,Active
+P0152,Finolex Flexible Cable 2 core 2.5,Finolex,Cable,Flexible Cable,2 core 2.5,Coil,1880.39,2153.05,14.5,85444900,Active
+P0153,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,208.84,257.71,23.4,94054090,Active
+P0154,Polycab House Wire 2.5 sqmm,Polycab,Wire,House Wire,2.5 sqmm,Coil,3849.29,4546.01,18.1,85444900,Active
+P0155,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,1712.0,2080.08,21.5,85444900,Active
+P0156,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,4197.78,5045.73,20.2,85444900,Active
+P0157,Anchor House Wire 4.0 sqmm,Anchor,Wire,House Wire,4.0 sqmm,Coil,1700.35,2013.21,18.4,85444900,Discontinued
+P0158,KEI Flexible Cable 3 core 1.5,KEI,Cable,Flexible Cable,3 core 1.5,Coil,945.35,1104.17,16.8,85444900,Active
+P0159,Goldmedal LED Light Panel 15W,Goldmedal,Lighting,LED Light,Panel 15W,Piece,926.15,1207.7,30.4,94054090,Active
+P0160,Polycab Armoured Cable 3.5C x 35,Polycab,Cable,Armoured Cable,3.5C x 35,Meter,648.39,732.68,13.0,85444900,Active
+P0161,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,661.08,795.94,20.4,85362000,Active
+P0162,Anchor House Wire 6.0 sqmm,Anchor,Wire,House Wire,6.0 sqmm,Coil,1116.51,1349.86,20.9,85444900,Active
+P0163,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,589.77,727.78,23.4,85362000,Active
+P0164,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,333.29,381.95,14.6,85444900,Active
+P0165,KEI Armoured Cable 3.5C x 50,KEI,Cable,Armoured Cable,3.5C x 50,Meter,787.51,879.65,11.7,85444900,Active
+P0166,Havells MCB 40A DP,Havells,Protection,MCB,40A DP,Piece,700.03,857.54,22.5,85362000,Active
+P0167,KEI House Wire 1.5 sqmm,KEI,Wire,House Wire,1.5 sqmm,Coil,2554.83,2950.83,15.5,85444900,Active
+P0168,Havells Switch & Socket 2 Module,Havells,Accessories,Switch & Socket,2 Module,Piece,400.98,517.67,29.1,85365090,Active
+P0169,Polycab House Wire 4.0 sqmm,Polycab,Wire,House Wire,4.0 sqmm,Coil,3789.03,4421.8,16.7,85444900,Active
+P0170,Polycab House Wire 6.0 sqmm,Polycab,Wire,House Wire,6.0 sqmm,Coil,3574.69,4321.8,20.9,85444900,Active
+P0171,Anchor MCB 6A SP,Anchor,Protection,MCB,6A SP,Piece,687.22,797.18,16.0,85362000,Active
+P0172,Polycab LED Light 12W,Polycab,Lighting,LED Light,12W,Piece,464.19,565.85,21.9,94054090,Active
+P0173,Havells Switch & Socket 2 Module,Havells,Accessories,Switch & Socket,2 Module,Piece,296.37,373.13,25.9,85365090,Active
+P0174,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,484.44,635.59,31.2,94054090,Discontinued
+P0175,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,249.12,313.89,26.0,39172390,Active
+P0176,Havells Switch & Socket Modular,Havells,Accessories,Switch & Socket,Modular,Piece,61.94,73.77,19.1,85365090,Active
+P0177,V-Guard Fan 1200mm,V-Guard,Appliance,Fan,1200mm,Piece,2441.23,2841.59,16.4,85044090,Active
+P0178,Polycab Armoured Cable 3.5C x 35,Polycab,Cable,Armoured Cable,3.5C x 35,Meter,940.72,1075.24,14.3,85444900,Active
+P0179,KEI Armoured Cable 3.5C x 35,KEI,Cable,Armoured Cable,3.5C x 35,Meter,606.7,694.67,14.5,85444900,Active
+P0180,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,350.14,405.81,15.9,85444900,Active
+P0181,Finolex Flexible Cable 2 core 1.5,Finolex,Cable,Flexible Cable,2 core 1.5,Coil,4601.92,5025.3,9.2,85444900,Discontinued
+P0182,KEI House Wire 4.0 sqmm,KEI,Wire,House Wire,4.0 sqmm,Coil,1799.39,2017.12,12.1,85444900,Discontinued
+P0183,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,366.82,447.89,22.1,85365090,Active
+P0184,Finolex House Wire 2.5 sqmm,Finolex,Wire,House Wire,2.5 sqmm,Coil,2438.63,2958.06,21.3,85444900,Discontinued
+P0185,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,370.35,418.87,13.1,85444900,Discontinued
+P0186,Legrand MCB 40A DP,Legrand,Protection,MCB,40A DP,Piece,528.52,625.77,18.4,85362000,Active
+P0187,Polycab House Wire 1.5 sqmm,Polycab,Wire,House Wire,1.5 sqmm,Coil,2809.46,3112.88,10.8,85444900,Active
+P0188,Havells Switch & Socket Modular,Havells,Accessories,Switch & Socket,Modular,Piece,204.5,253.58,24.0,85365090,Active
+P0189,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,214.48,247.94,15.6,39172390,Active
+P0190,RR Kabel House Wire 2.5 sqmm,RR Kabel,Wire,House Wire,2.5 sqmm,Coil,2253.02,2539.15,12.7,85444900,Active
+P0191,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,108.76,128.77,18.4,39172390,Active
+P0192,V-Guard Stabilizer 5kVA,V-Guard,Appliance,Stabilizer,5kVA,Piece,1421.54,1631.93,14.8,85044090,Active
+P0193,Polycab Armoured Cable 3.5C x 35,Polycab,Cable,Armoured Cable,3.5C x 35,Meter,581.79,655.68,12.7,85444900,Active
+P0194,Anchor Switch & Socket 2 Module,Anchor,Accessories,Switch & Socket,2 Module,Piece,192.35,240.44,25.0,85365090,Active
+P0195,RR Kabel House Wire 1.5 sqmm,RR Kabel,Wire,House Wire,1.5 sqmm,Coil,2781.46,3176.43,14.2,85444900,Active
+P0196,Polycab Fan 1400mm,Polycab,Appliance,Fan,1400mm,Piece,2856.37,3241.98,13.5,85044090,Active
+P0197,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,307.71,342.79,11.4,85444900,Active
+P0198,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,680.23,765.26,12.5,85444900,Active
+P0199,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,1355.94,1586.45,17.0,85044090,Active
+P0200,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,422.09,521.28,23.5,85365090,Active
+P0201,Polycab House Wire 0.75 sqmm,Polycab,Wire,House Wire,0.75 sqmm,Coil,3298.7,3714.34,12.6,85444900,Active
+P0202,Anchor House Wire 1.5 sqmm,Anchor,Wire,House Wire,1.5 sqmm,Coil,3211.67,3831.52,19.3,85444900,Active
+P0203,Polycab House Wire 1.0 sqmm,Polycab,Wire,House Wire,1.0 sqmm,Coil,1208.81,1419.14,17.4,85444900,Active
+P0204,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,173.56,207.92,19.8,39172390,Active
+P0205,Finolex Armoured Cable 4C x 6,Finolex,Cable,Armoured Cable,4C x 6,Meter,212.04,240.45,13.4,85444900,Active
+P0206,Finolex Armoured Cable 3.5C x 25,Finolex,Cable,Armoured Cable,3.5C x 25,Meter,303.03,351.21,15.9,85444900,Discontinued
+P0207,Polycab Flexible Cable 2 core 2.5,Polycab,Cable,Flexible Cable,2 core 2.5,Coil,5179.3,5780.1,11.6,85444900,Active
+P0208,Finolex Conduit Pipe 25mm,Finolex,Conduit,Conduit Pipe,25mm,Piece,68.42,83.13,21.5,39172390,Active
+P0209,Finolex Armoured Cable 3.5C x 25,Finolex,Cable,Armoured Cable,3.5C x 25,Meter,449.57,512.06,13.9,85444900,Active
+P0210,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,291.21,359.94,23.6,85365090,Active
+P0211,Anchor Switch & Socket 2 Module,Anchor,Accessories,Switch & Socket,2 Module,Piece,44.28,53.09,19.9,85365090,Active
+P0212,Finolex Armoured Cable 3.5C x 25,Finolex,Cable,Armoured Cable,3.5C x 25,Meter,482.47,524.93,8.8,85444900,Active
+P0213,Anchor Switch & Socket 2 Module,Anchor,Accessories,Switch & Socket,2 Module,Piece,422.38,533.04,26.2,85365090,Active
+P0214,KEI House Wire 4.0 sqmm,KEI,Wire,House Wire,4.0 sqmm,Coil,2897.95,3373.21,16.4,85444900,Active
+P0215,KEI Flexible Cable 2 core 2.5,KEI,Cable,Flexible Cable,2 core 2.5,Coil,2223.11,2452.09,10.3,85444900,Active
+P0216,Finolex House Wire 1.0 sqmm,Finolex,Wire,House Wire,1.0 sqmm,Coil,4027.09,4731.83,17.5,85444900,Active
+P0217,Finolex Conduit Pipe 32mm,Finolex,Conduit,Conduit Pipe,32mm,Piece,230.13,282.6,22.8,39172390,Active
+P0218,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,2741.74,3177.68,15.9,85044090,Active
+P0219,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,1034.62,1176.36,13.7,85044090,Active
+P0220,Havells House Wire 4.0 sqmm,Havells,Wire,House Wire,4.0 sqmm,Coil,2758.98,3161.79,14.6,85444900,Active
+P0221,V-Guard Stabilizer 4kVA,V-Guard,Appliance,Stabilizer,4kVA,Piece,2684.12,3078.69,14.7,85044090,Active
+P0222,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,250.7,301.59,20.3,39172390,Active
+P0223,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,538.78,589.43,9.4,85444900,Active
+P0224,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,120.06,152.36,26.9,39172390,Active
+P0225,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,163.46,184.71,13.0,85444900,Active
+P0226,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,95.44,120.16,25.9,39172390,Active
+P0227,Finolex Flexible Cable 3 core 1.5,Finolex,Cable,Flexible Cable,3 core 1.5,Coil,1356.41,1559.87,15.0,85444900,Active
+P0228,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,170.91,217.23,27.1,39172390,Active
+P0229,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,3028.91,3631.66,19.9,85444900,Active
+P0230,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,322.48,391.49,21.4,85365090,Active
+P0231,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,318.46,388.52,22.0,85362000,Active
+P0232,Legrand Switch & Socket 6A,Legrand,Accessories,Switch & Socket,6A,Piece,166.63,211.29,26.8,85365090,Active
+P0233,Finolex House Wire 6.0 sqmm,Finolex,Wire,House Wire,6.0 sqmm,Coil,1845.51,2199.85,19.2,85444900,Active
+P0234,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,617.12,752.89,22.0,85362000,Active
+P0235,Polycab Fan 1200mm,Polycab,Appliance,Fan,1200mm,Piece,1874.43,2189.33,16.8,85044090,Active
+P0236,Anchor House Wire 6.0 sqmm,Anchor,Wire,House Wire,6.0 sqmm,Coil,3432.49,3871.85,12.8,85444900,Active
+P0237,Goldmedal MCB 16A SP,Goldmedal,Protection,MCB,16A SP,Piece,334.38,415.63,24.3,85362000,Active
+P0238,Finolex Armoured Cable 4C x 6,Finolex,Cable,Armoured Cable,4C x 6,Meter,537.41,598.14,11.3,85444900,Active
+P0239,Polycab LED Light 12W,Polycab,Lighting,LED Light,12W,Piece,967.92,1130.53,16.8,94054090,Active
+P0240,Anchor Switch & Socket 4 Module,Anchor,Accessories,Switch & Socket,4 Module,Piece,413.77,493.63,19.3,85365090,Active
+P0241,Anchor MCB 40A DP,Anchor,Protection,MCB,40A DP,Piece,165.95,205.45,23.8,85362000,Active
+P0242,RR Kabel House Wire 2.5 sqmm,RR Kabel,Wire,House Wire,2.5 sqmm,Coil,839.06,973.31,16.0,85444900,Active
+P0243,Legrand MCB 16A SP,Legrand,Protection,MCB,16A SP,Piece,127.19,157.84,24.1,85362000,Active
+P0244,Havells MCB 16A SP,Havells,Protection,MCB,16A SP,Piece,133.36,165.23,23.9,85362000,Active
+P0245,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,492.34,531.73,8.0,85444900,Active
+P0246,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,6165.27,7059.23,14.5,85444900,Active
+P0247,KEI House Wire 1.5 sqmm,KEI,Wire,House Wire,1.5 sqmm,Coil,1082.56,1222.21,12.9,85444900,Active
+P0248,Havells House Wire 0.75 sqmm,Havells,Wire,House Wire,0.75 sqmm,Coil,3620.24,4199.48,16.0,85444900,Active
+P0249,Havells Switch & Socket 16A,Havells,Accessories,Switch & Socket,16A,Piece,354.75,423.57,19.4,85365090,Discontinued
+P0250,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,186.16,214.46,15.2,39172390,Active
+P0251,Polycab LED Light Batten 20W,Polycab,Lighting,LED Light,Batten 20W,Piece,587.62,774.48,31.8,94054090,Active
+P0252,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,179.85,229.67,27.7,39172390,Active
+P0253,Polycab House Wire 1.5 sqmm,Polycab,Wire,House Wire,1.5 sqmm,Coil,1506.0,1775.57,17.9,85444900,Active
+P0254,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,156.8,176.24,12.4,85444900,Active
+P0255,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,2371.41,2800.64,18.1,85044090,Active
+P0256,KEI Flexible Cable 2 core 1.5,KEI,Cable,Flexible Cable,2 core 1.5,Coil,2543.28,2782.35,9.4,85444900,Active
+P0257,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,450.53,515.86,14.5,85444900,Active
+P0258,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,2899.06,3362.91,16.0,85444900,Active
+P0259,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,229.44,277.62,21.0,85365090,Active
+P0260,V-Guard Fan 1400mm,V-Guard,Appliance,Fan,1400mm,Piece,2066.46,2376.43,15.0,85044090,Active
+P0261,Finolex House Wire 6.0 sqmm,Finolex,Wire,House Wire,6.0 sqmm,Coil,2156.97,2484.83,15.2,85444900,Active
+P0262,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,205.16,226.91,10.6,85444900,Active
+P0263,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,191.75,227.99,18.9,39172390,Discontinued
+P0264,RR Kabel Flexible Cable 3 core 4.0,RR Kabel,Cable,Flexible Cable,3 core 4.0,Coil,6489.64,7235.95,11.5,85444900,Active
+P0265,V-Guard House Wire 6.0 sqmm,V-Guard,Wire,House Wire,6.0 sqmm,Coil,2913.17,3332.67,14.4,85444900,Active
+P0266,Havells House Wire 1.0 sqmm,Havells,Wire,House Wire,1.0 sqmm,Coil,3662.78,4325.74,18.1,85444900,Active
+P0267,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,2928.04,3440.45,17.5,85444900,Discontinued
+P0268,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,1787.03,2101.55,17.6,85044090,Active
+P0269,Finolex Conduit Pipe 32mm,Finolex,Conduit,Conduit Pipe,32mm,Piece,182.9,214.91,17.5,39172390,Active
+P0270,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,462.47,578.09,25.0,94054090,Active
+P0271,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,259.2,305.86,18.0,39172390,Active
+P0272,Finolex House Wire 1.0 sqmm,Finolex,Wire,House Wire,1.0 sqmm,Coil,3677.53,4243.87,15.4,85444900,Active
+P0273,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,332.19,417.23,25.6,85365090,Active
+P0274,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,3176.92,3847.25,21.1,85444900,Active
+P0275,KEI Armoured Cable 3.5C x 35,KEI,Cable,Armoured Cable,3.5C x 35,Meter,220.73,241.92,9.6,85444900,Active
+P0276,KEI House Wire 1.5 sqmm,KEI,Wire,House Wire,1.5 sqmm,Coil,2616.78,2993.6,14.4,85444900,Active
+P0277,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,1747.98,2132.54,22.0,85444900,Active
+P0278,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,67.57,80.0,18.4,39172390,Active
+P0279,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,848.71,969.23,14.2,85444900,Active
+P0280,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,3716.04,4340.33,16.8,85444900,Active
+P0281,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,254.43,293.87,15.5,85444900,Active
+P0282,V-Guard Stabilizer 5kVA,V-Guard,Appliance,Stabilizer,5kVA,Piece,3991.58,4422.67,10.8,85044090,Active
+P0283,Finolex Flexible Cable 3 core 1.5,Finolex,Cable,Flexible Cable,3 core 1.5,Coil,4340.8,4766.2,9.8,85444900,Active
+P0284,Finolex Flexible Cable 2 core 2.5,Finolex,Cable,Flexible Cable,2 core 2.5,Coil,4588.9,5300.18,15.5,85444900,Active
+P0285,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,804.95,870.96,8.2,85444900,Discontinued
+P0286,Havells Switch & Socket Modular,Havells,Accessories,Switch & Socket,Modular,Piece,324.75,410.81,26.5,85365090,Active
+P0287,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,361.26,474.33,31.3,94054090,Active
+P0288,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,366.87,398.42,8.6,85444900,Discontinued
+P0289,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,84.89,103.99,22.5,39172390,Active
+P0290,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,1244.22,1414.68,13.7,85044090,Active
+P0291,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,98.84,116.14,17.5,39172390,Active
+P0292,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,94.62,119.32,26.1,39172390,Active
+P0293,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,3359.08,3896.53,16.0,85444900,Active
+P0294,Finolex Armoured Cable 4C x 6,Finolex,Cable,Armoured Cable,4C x 6,Meter,139.24,160.96,15.6,85444900,Active
+P0295,Goldmedal Switch & Socket 4 Module,Goldmedal,Accessories,Switch & Socket,4 Module,Piece,192.04,222.38,15.8,85365090,Active
+P0296,RR Kabel Flexible Cable 3 core 1.5,RR Kabel,Cable,Flexible Cable,3 core 1.5,Coil,3905.47,4553.78,16.6,85444900,Active
+P0297,RR Kabel Flexible Cable 3 core 2.5,RR Kabel,Cable,Flexible Cable,3 core 2.5,Coil,2949.25,3320.86,12.6,85444900,Active
+P0298,Polycab LED Light 18W,Polycab,Lighting,LED Light,18W,Piece,136.47,169.36,24.1,94054090,Active
+P0299,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,468.91,566.91,20.9,85365090,Active
+P0300,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,1356.66,1575.08,16.1,85444900,Active
+P0301,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,5402.21,6142.31,13.7,85444900,Active
+P0302,RR Kabel House Wire 1.5 sqmm,RR Kabel,Wire,House Wire,1.5 sqmm,Coil,3956.36,4502.34,13.8,85444900,Active
+P0303,Finolex Armoured Cable 4C x 10,Finolex,Cable,Armoured Cable,4C x 10,Meter,399.19,457.47,14.6,85444900,Active
+P0304,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,2785.43,3167.03,13.7,85044090,Active
+P0305,Goldmedal LED Light 18W,Goldmedal,Lighting,LED Light,18W,Piece,888.63,1133.89,27.6,94054090,Active
+P0306,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,3125.91,3682.32,17.8,85044090,Active
+P0307,Finolex House Wire 4.0 sqmm,Finolex,Wire,House Wire,4.0 sqmm,Coil,2355.59,2739.55,16.3,85444900,Active
+P0308,KEI Flexible Cable 2 core 2.5,KEI,Cable,Flexible Cable,2 core 2.5,Coil,5501.3,6117.45,11.2,85444900,Active
+P0309,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,379.03,444.98,17.4,85362000,Active
+P0310,Polycab LED Light Batten 20W,Polycab,Lighting,LED Light,Batten 20W,Piece,1017.34,1322.54,30.0,94054090,Active
+P0311,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,2061.11,2306.38,11.9,85444900,Active
+P0312,Finolex Armoured Cable 3.5C x 35,Finolex,Cable,Armoured Cable,3.5C x 35,Meter,501.52,563.21,12.3,85444900,Active
+P0313,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,1382.59,1555.41,12.5,85044090,Active
+P0314,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,705.07,800.25,13.5,85444900,Active
+P0315,Finolex Armoured Cable 3.5C x 50,Finolex,Cable,Armoured Cable,3.5C x 50,Meter,221.16,250.8,13.4,85444900,Active
+P0316,Legrand MCB 16A SP,Legrand,Protection,MCB,16A SP,Piece,287.18,332.27,15.7,85362000,Active
+P0317,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,204.41,239.16,17.0,39172390,Active
+P0318,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,1037.75,1233.88,18.9,85444900,Active
+P0319,Polycab LED Light 12W,Polycab,Lighting,LED Light,12W,Piece,723.46,845.0,16.8,94054090,Active
+P0320,Havells House Wire 6.0 sqmm,Havells,Wire,House Wire,6.0 sqmm,Coil,3386.22,3728.23,10.1,85444900,Active
+P0321,V-Guard Fan BLDC,V-Guard,Appliance,Fan,BLDC,Piece,2024.26,2267.17,12.0,85044090,Active
+P0322,Anchor Switch & Socket 6A,Anchor,Accessories,Switch & Socket,6A,Piece,325.27,385.44,18.5,85365090,Active
+P0323,RR Kabel House Wire 1.0 sqmm,RR Kabel,Wire,House Wire,1.0 sqmm,Coil,2133.49,2562.32,20.1,85444900,Active
+P0324,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,1369.2,1608.81,17.5,85044090,Active
+P0325,Anchor Switch & Socket 6A,Anchor,Accessories,Switch & Socket,6A,Piece,167.78,208.05,24.0,85365090,Active
+P0326,Anchor Conduit Pipe Heavy 25mm,Anchor,Conduit,Conduit Pipe,Heavy 25mm,Piece,235.64,273.11,15.9,39172390,Active
+P0327,Anchor Switch & Socket Modular,Anchor,Accessories,Switch & Socket,Modular,Piece,107.31,130.81,21.9,85365090,Active
+P0328,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,591.26,674.63,14.1,85444900,Active
+P0329,RR Kabel Flexible Cable 3 core 2.5,RR Kabel,Cable,Flexible Cable,3 core 2.5,Coil,3785.57,4156.56,9.8,85444900,Active
+P0330,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,2712.17,3015.93,11.2,85444900,Active
+P0331,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,370.62,421.77,13.8,85444900,Discontinued
+P0332,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,517.35,610.99,18.1,85362000,Active
+P0333,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,2387.1,2850.2,19.4,85044090,Active
+P0334,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,1757.84,2033.82,15.7,85444900,Active
+P0335,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,207.61,256.4,23.5,39172390,Active
+P0336,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,558.38,619.24,10.9,85444900,Active
+P0337,Polycab LED Light Batten 20W,Polycab,Lighting,LED Light,Batten 20W,Piece,270.24,336.72,24.6,94054090,Active
+P0338,RR Kabel Flexible Cable 2 core 1.5,RR Kabel,Cable,Flexible Cable,2 core 1.5,Coil,4709.65,5439.65,15.5,85444900,Active
+P0339,RR Kabel Flexible Cable 2 core 1.5,RR Kabel,Cable,Flexible Cable,2 core 1.5,Coil,3439.22,3906.95,13.6,85444900,Active
+P0340,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,2577.38,2938.21,14.0,85044090,Active
+P0341,Havells Switch & Socket 6A,Havells,Accessories,Switch & Socket,6A,Piece,55.15,66.29,20.2,85365090,Active
+P0342,Legrand Switch & Socket 2 Module,Legrand,Accessories,Switch & Socket,2 Module,Piece,49.12,59.48,21.1,85365090,Active
+P0343,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,430.8,495.85,15.1,85444900,Active
+P0344,RR Kabel Flexible Cable 3 core 2.5,RR Kabel,Cable,Flexible Cable,3 core 2.5,Coil,1349.4,1588.24,17.7,85444900,Active
+P0345,Polycab Armoured Cable 3.5C x 25,Polycab,Cable,Armoured Cable,3.5C x 25,Meter,268.13,301.11,12.3,85444900,Active
+P0346,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,571.27,712.37,24.7,85362000,Active
+P0347,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,454.45,543.98,19.7,94054090,Active
+P0348,Polycab Flexible Cable 2 core 1.5,Polycab,Cable,Flexible Cable,2 core 1.5,Coil,1080.42,1241.4,14.9,85444900,Active
+P0349,V-Guard House Wire 1.0 sqmm,V-Guard,Wire,House Wire,1.0 sqmm,Coil,1381.59,1536.33,11.2,85444900,Discontinued
+P0350,Finolex House Wire 1.0 sqmm,Finolex,Wire,House Wire,1.0 sqmm,Coil,3278.92,3764.2,14.8,85444900,Active
+P0351,Polycab House Wire 1.0 sqmm,Polycab,Wire,House Wire,1.0 sqmm,Coil,2438.83,2768.07,13.5,85444900,Active
+P0352,Havells Fan Decorative,Havells,Appliance,Fan,Decorative,Piece,1483.03,1761.84,18.8,85044090,Active
+P0353,Finolex Conduit Pipe 32mm,Finolex,Conduit,Conduit Pipe,32mm,Piece,100.53,122.45,21.8,39172390,Active
+P0354,Havells MCB 40A DP,Havells,Protection,MCB,40A DP,Piece,449.07,505.65,12.6,85362000,Active
+P0355,Havells LED Light Batten 20W,Havells,Lighting,LED Light,Batten 20W,Piece,391.48,480.35,22.7,94054090,Active
+P0356,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,226.86,268.15,18.2,39172390,Active
+P0357,KEI House Wire 4.0 sqmm,KEI,Wire,House Wire,4.0 sqmm,Coil,2115.01,2432.26,15.0,85444900,Active
+P0358,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,1822.43,2021.07,10.9,85444900,Active
+P0359,Anchor MCB 6A SP,Anchor,Protection,MCB,6A SP,Piece,273.76,330.7,20.8,85362000,Active
+P0360,RR Kabel House Wire 4.0 sqmm,RR Kabel,Wire,House Wire,4.0 sqmm,Coil,3221.28,3759.23,16.7,85444900,Active
+P0361,RR Kabel Flexible Cable 3 core 1.5,RR Kabel,Cable,Flexible Cable,3 core 1.5,Coil,6259.31,6828.91,9.1,85444900,Active
+P0362,Goldmedal Switch & Socket 2 Module,Goldmedal,Accessories,Switch & Socket,2 Module,Piece,441.93,554.18,25.4,85365090,Active
+P0363,Anchor MCB 63A DP,Anchor,Protection,MCB,63A DP,Piece,306.19,354.26,15.7,85362000,Active
+P0364,Havells Fan Decorative,Havells,Appliance,Fan,Decorative,Piece,1759.2,2089.93,18.8,85044090,Active
+P0365,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,752.15,831.88,10.6,85444900,Active
+P0366,Anchor Switch & Socket 4 Module,Anchor,Accessories,Switch & Socket,4 Module,Piece,419.52,529.01,26.1,85365090,Discontinued
+P0367,Finolex Conduit Pipe 32mm,Finolex,Conduit,Conduit Pipe,32mm,Piece,73.53,87.21,18.6,39172390,Active
+P0368,KEI Flexible Cable 3 core 4.0,KEI,Cable,Flexible Cable,3 core 4.0,Coil,4565.8,5259.8,15.2,85444900,Active
+P0369,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,502.49,572.34,13.9,85444900,Active
+P0370,Polycab LED Light Panel 15W,Polycab,Lighting,LED Light,Panel 15W,Piece,251.41,327.34,30.2,94054090,Active
+P0371,V-Guard Stabilizer 4kVA,V-Guard,Appliance,Stabilizer,4kVA,Piece,3968.93,4345.98,9.5,85044090,Active
+P0372,Polycab House Wire 2.5 sqmm,Polycab,Wire,House Wire,2.5 sqmm,Coil,1138.09,1338.39,17.6,85444900,Active
+P0373,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,3453.65,3781.75,9.5,85444900,Active
+P0374,V-Guard Fan BLDC,V-Guard,Appliance,Fan,BLDC,Piece,985.4,1136.17,15.3,85044090,Active
+P0375,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,931.31,1006.75,8.1,85444900,Active
+P0376,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,670.01,795.97,18.8,85362000,Active
+P0377,Finolex Armoured Cable 3.5C x 50,Finolex,Cable,Armoured Cable,3.5C x 50,Meter,341.88,380.17,11.2,85444900,Active
+P0378,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,292.98,359.78,22.8,85362000,Active
+P0379,Legrand Switch & Socket 6A,Legrand,Accessories,Switch & Socket,6A,Piece,215.35,259.93,20.7,85365090,Active
+P0380,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,414.91,487.93,17.6,85362000,Active
+P0381,Finolex House Wire 4.0 sqmm,Finolex,Wire,House Wire,4.0 sqmm,Coil,3912.99,4413.85,12.8,85444900,Active
+P0382,Havells Switch & Socket 2 Module,Havells,Accessories,Switch & Socket,2 Module,Piece,155.64,200.62,28.9,85365090,Active
+P0383,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,448.3,536.62,19.7,85365090,Active
+P0384,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,105.84,129.02,21.9,39172390,Active
+P0385,KEI Armoured Cable 4C x 10,KEI,Cable,Armoured Cable,4C x 10,Meter,395.34,450.69,14.0,85444900,Active
+P0386,Legrand Switch & Socket 4 Module,Legrand,Accessories,Switch & Socket,4 Module,Piece,366.73,440.81,20.2,85365090,Active
+P0387,Polycab House Wire 1.5 sqmm,Polycab,Wire,House Wire,1.5 sqmm,Coil,2798.35,3285.26,17.4,85444900,Active
+P0388,Goldmedal MCB 6A SP,Goldmedal,Protection,MCB,6A SP,Piece,496.81,607.1,22.2,85362000,Active
+P0389,Polycab LED Light Panel 15W,Polycab,Lighting,LED Light,Panel 15W,Piece,509.12,646.07,26.9,94054090,Active
+P0390,Polycab LED Light 18W,Polycab,Lighting,LED Light,18W,Piece,889.98,1133.83,27.4,94054090,Active
+P0391,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,2673.4,2940.74,10.0,85444900,Discontinued
+P0392,Anchor House Wire 1.5 sqmm,Anchor,Wire,House Wire,1.5 sqmm,Coil,1012.92,1124.34,11.0,85444900,Active
+P0393,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,45.78,54.48,19.0,39172390,Active
+P0394,Finolex Armoured Cable 4C x 6,Finolex,Cable,Armoured Cable,4C x 6,Meter,130.24,144.96,11.3,85444900,Active
+P0395,Havells Switch & Socket 16A,Havells,Accessories,Switch & Socket,16A,Piece,289.52,340.19,17.5,85365090,Active
+P0396,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,529.29,574.28,8.5,85444900,Active
+P0397,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,119.45,151.94,27.2,39172390,Active
+P0398,Finolex Flexible Cable 3 core 2.5,Finolex,Cable,Flexible Cable,3 core 2.5,Coil,1499.05,1674.44,11.7,85444900,Active
+P0399,Anchor Conduit Pipe 32mm,Anchor,Conduit,Conduit Pipe,32mm,Piece,136.85,164.22,20.0,39172390,Active
+P0400,Havells Switch & Socket 16A,Havells,Accessories,Switch & Socket,16A,Piece,168.69,209.18,24.0,85365090,Active
+P0401,Finolex Flexible Cable 3 core 2.5,Finolex,Cable,Flexible Cable,3 core 2.5,Coil,6324.86,7058.54,11.6,85444900,Active
+P0402,Finolex Flexible Cable 3 core 1.5,Finolex,Cable,Flexible Cable,3 core 1.5,Coil,3005.91,3495.87,16.3,85444900,Active
+P0403,Polycab LED Light 12W,Polycab,Lighting,LED Light,12W,Piece,675.92,842.87,24.7,94054090,Active
+P0404,Finolex Conduit Pipe 25mm,Finolex,Conduit,Conduit Pipe,25mm,Piece,136.46,161.16,18.1,39172390,Active
+P0405,KEI Flexible Cable 3 core 2.5,KEI,Cable,Flexible Cable,3 core 2.5,Coil,1679.4,1875.89,11.7,85444900,Active
+P0406,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,1116.42,1338.59,19.9,85044090,Active
+P0407,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,213.96,254.61,19.0,39172390,Active
+P0408,Finolex House Wire 0.75 sqmm,Finolex,Wire,House Wire,0.75 sqmm,Coil,3379.79,3984.77,17.9,85444900,Active
+P0409,Havells House Wire 4.0 sqmm,Havells,Wire,House Wire,4.0 sqmm,Coil,4141.81,4891.48,18.1,85444900,Active
+P0410,Havells LED Light 9W,Havells,Lighting,LED Light,9W,Piece,70.97,85.23,20.1,94054090,Active
+P0411,Finolex Flexible Cable 3 core 2.5,Finolex,Cable,Flexible Cable,3 core 2.5,Coil,2995.07,3390.42,13.2,85444900,Active
+P0412,Havells MCB 32A DP,Havells,Protection,MCB,32A DP,Piece,718.6,850.1,18.3,85362000,Active
+P0413,V-Guard House Wire 0.75 sqmm,V-Guard,Wire,House Wire,0.75 sqmm,Coil,3601.18,4278.2,18.8,85444900,Active
+P0414,Anchor MCB 63A DP,Anchor,Protection,MCB,63A DP,Piece,404.58,478.21,18.2,85362000,Active
+P0415,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,1625.59,1919.82,18.1,85044090,Active
+P0416,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,682.03,745.46,9.3,85444900,Active
+P0417,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,1796.76,2048.31,14.0,85444900,Active
+P0418,Polycab Fan 1400mm,Polycab,Appliance,Fan,1400mm,Piece,1369.37,1596.69,16.6,85044090,Active
+P0419,Havells MCB 40A DP,Havells,Protection,MCB,40A DP,Piece,471.24,551.82,17.1,85362000,Active
+P0420,Polycab House Wire 4.0 sqmm,Polycab,Wire,House Wire,4.0 sqmm,Coil,1011.22,1218.52,20.5,85444900,Active
+P0421,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,97.72,123.22,26.1,39172390,Active
+P0422,Havells Switch & Socket 2 Module,Havells,Accessories,Switch & Socket,2 Module,Piece,307.03,380.1,23.8,85365090,Active
+P0423,KEI Armoured Cable 3.5C x 35,KEI,Cable,Armoured Cable,3.5C x 35,Meter,795.4,903.57,13.6,85444900,Active
+P0424,Finolex House Wire 6.0 sqmm,Finolex,Wire,House Wire,6.0 sqmm,Coil,1125.51,1253.82,11.4,85444900,Active
+P0425,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,3075.39,3518.25,14.4,85444900,Active
+P0426,Anchor Conduit Pipe 25mm,Anchor,Conduit,Conduit Pipe,25mm,Piece,162.08,195.95,20.9,39172390,Active
+P0427,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,230.41,293.31,27.3,39172390,Active
+P0428,Polycab Fan BLDC,Polycab,Appliance,Fan,BLDC,Piece,1870.55,2149.26,14.9,85044090,Active
+P0429,Anchor MCB 6A SP,Anchor,Protection,MCB,6A SP,Piece,454.89,556.33,22.3,85362000,Active
+P0430,Polycab Flexible Cable 3 core 4.0,Polycab,Cable,Flexible Cable,3 core 4.0,Coil,2516.55,2919.2,16.0,85444900,Active
+P0431,KEI Flexible Cable 3 core 4.0,KEI,Cable,Flexible Cable,3 core 4.0,Coil,3760.51,4294.5,14.2,85444900,Active
+P0432,Finolex Armoured Cable 4C x 10,Finolex,Cable,Armoured Cable,4C x 10,Meter,802.77,869.4,8.3,85444900,Active
+P0433,Finolex Conduit Pipe 20mm,Finolex,Conduit,Conduit Pipe,20mm,Piece,201.92,248.77,23.2,39172390,Active
+P0434,RR Kabel House Wire 2.5 sqmm,RR Kabel,Wire,House Wire,2.5 sqmm,Coil,1582.99,1904.34,20.3,85444900,Active
+P0435,RR Kabel House Wire 1.0 sqmm,RR Kabel,Wire,House Wire,1.0 sqmm,Coil,1395.07,1658.74,18.9,85444900,Active
+P0436,RR Kabel Flexible Cable 2 core 2.5,RR Kabel,Cable,Flexible Cable,2 core 2.5,Coil,4350.45,5050.87,16.1,85444900,Active
+P0437,KEI Armoured Cable 3.5C x 50,KEI,Cable,Armoured Cable,3.5C x 50,Meter,561.79,633.7,12.8,85444900,Active
+P0438,Goldmedal MCB 32A DP,Goldmedal,Protection,MCB,32A DP,Piece,459.37,571.46,24.4,85362000,Active
+P0439,RR Kabel House Wire 1.0 sqmm,RR Kabel,Wire,House Wire,1.0 sqmm,Coil,4067.84,4857.0,19.4,85444900,Active
+P0440,Legrand Switch & Socket 16A,Legrand,Accessories,Switch & Socket,16A,Piece,146.11,183.66,25.7,85365090,Active
+P0441,KEI Armoured Cable 4C x 6,KEI,Cable,Armoured Cable,4C x 6,Meter,526.25,592.56,12.6,85444900,Active
+P0442,Anchor Conduit Pipe 20mm,Anchor,Conduit,Conduit Pipe,20mm,Piece,179.4,226.58,26.3,39172390,Active
+P0443,Finolex Armoured Cable 3.5C x 50,Finolex,Cable,Armoured Cable,3.5C x 50,Meter,497.4,556.59,11.9,85444900,Active
+P0444,RR Kabel House Wire 6.0 sqmm,RR Kabel,Wire,House Wire,6.0 sqmm,Coil,4101.13,4822.93,17.6,85444900,Active
+P0445,RR Kabel Flexible Cable 2 core 2.5,RR Kabel,Cable,Flexible Cable,2 core 2.5,Coil,6321.52,7358.25,16.4,85444900,Active
+P0446,Anchor House Wire 1.5 sqmm,Anchor,Wire,House Wire,1.5 sqmm,Coil,2592.95,2893.73,11.6,85444900,Active
+P0447,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,158.13,178.69,13.0,85444900,Active
+P0448,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,3456.5,4075.21,17.9,85444900,Active
+P0449,Legrand Switch & Socket Modular,Legrand,Accessories,Switch & Socket,Modular,Piece,105.74,136.4,29.0,85365090,Active
+P0450,Havells Fan 1200mm,Havells,Appliance,Fan,1200mm,Piece,1786.65,2126.11,19.0,85044090,Active
+P0451,Anchor House Wire 6.0 sqmm,Anchor,Wire,House Wire,6.0 sqmm,Coil,3133.02,3534.05,12.8,85444900,Active
+P0452,Havells House Wire 1.0 sqmm,Havells,Wire,House Wire,1.0 sqmm,Coil,2342.66,2614.41,11.6,85444900,Active
+P0453,Havells House Wire 0.75 sqmm,Havells,Wire,House Wire,0.75 sqmm,Coil,3119.37,3737.01,19.8,85444900,Active
+P0454,Anchor MCB 40A DP,Anchor,Protection,MCB,40A DP,Piece,153.21,179.26,17.0,85362000,Active
+P0455,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,851.22,928.68,9.1,85444900,Active
+P0456,Havells MCB 16A SP,Havells,Protection,MCB,16A SP,Piece,151.73,181.01,19.3,85362000,Active
+P0457,Polycab Armoured Cable 3.5C x 35,Polycab,Cable,Armoured Cable,3.5C x 35,Meter,641.31,700.31,9.2,85444900,Active
+P0458,Havells MCB 6A SP,Havells,Protection,MCB,6A SP,Piece,656.92,747.57,13.8,85362000,Active
+P0459,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,1657.63,1846.6,11.4,85044090,Active
+P0460,Polycab LED Light Batten 20W,Polycab,Lighting,LED Light,Batten 20W,Piece,684.01,859.8,25.7,94054090,Active
+P0461,Havells Fan 1400mm,Havells,Appliance,Fan,1400mm,Piece,2114.94,2434.3,15.1,85044090,Active
+P0462,Anchor Switch & Socket 16A,Anchor,Accessories,Switch & Socket,16A,Piece,255.23,297.85,16.7,85365090,Active
+P0463,Finolex House Wire 1.5 sqmm,Finolex,Wire,House Wire,1.5 sqmm,Coil,3965.43,4425.42,11.6,85444900,Active
+P0464,Finolex Armoured Cable 4C x 10,Finolex,Cable,Armoured Cable,4C x 10,Meter,686.84,783.68,14.1,85444900,Active
+P0465,KEI House Wire 4.0 sqmm,KEI,Wire,House Wire,4.0 sqmm,Coil,889.74,1006.3,13.1,85444900,Discontinued
+P0466,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,2364.28,2718.92,15.0,85044090,Active
+P0467,Havells House Wire 6.0 sqmm,Havells,Wire,House Wire,6.0 sqmm,Coil,2554.81,2999.35,17.4,85444900,Active
+P0468,Anchor MCB 16A SP,Anchor,Protection,MCB,16A SP,Piece,437.2,511.96,17.1,85362000,Active
+P0469,KEI Armoured Cable 3.5C x 25,KEI,Cable,Armoured Cable,3.5C x 25,Meter,377.44,420.85,11.5,85444900,Active
+P0470,Polycab Flexible Cable 2 core 1.5,Polycab,Cable,Flexible Cable,2 core 1.5,Coil,6077.92,6685.71,10.0,85444900,Active
+P0471,Polycab Flexible Cable 2 core 1.5,Polycab,Cable,Flexible Cable,2 core 1.5,Coil,970.92,1069.95,10.2,85444900,Discontinued
+P0472,Finolex Armoured Cable 4C x 10,Finolex,Cable,Armoured Cable,4C x 10,Meter,549.29,629.49,14.6,85444900,Active
+P0473,Anchor House Wire 6.0 sqmm,Anchor,Wire,House Wire,6.0 sqmm,Coil,3796.77,4529.55,19.3,85444900,Discontinued
+P0474,KEI Flexible Cable 3 core 4.0,KEI,Cable,Flexible Cable,3 core 4.0,Coil,1257.68,1451.36,15.4,85444900,Active
+P0475,Polycab Fan Decorative,Polycab,Appliance,Fan,Decorative,Piece,1074.74,1274.64,18.6,85044090,Active
+P0476,Polycab House Wire 4.0 sqmm,Polycab,Wire,House Wire,4.0 sqmm,Coil,3043.13,3390.05,11.4,85444900,Active
+P0477,Polycab House Wire 1.0 sqmm,Polycab,Wire,House Wire,1.0 sqmm,Coil,813.23,930.34,14.4,85444900,Active
+P0478,Polycab House Wire 4.0 sqmm,Polycab,Wire,House Wire,4.0 sqmm,Coil,3501.06,4152.26,18.6,85444900,Active
+P0479,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,6028.79,6746.22,11.9,85444900,Active
+P0480,Finolex House Wire 4.0 sqmm,Finolex,Wire,House Wire,4.0 sqmm,Coil,3040.31,3362.58,10.6,85444900,Active
+P0481,Finolex House Wire 2.5 sqmm,Finolex,Wire,House Wire,2.5 sqmm,Coil,894.69,1034.26,15.6,85444900,Active
+P0482,KEI Flexible Cable 2 core 1.5,KEI,Cable,Flexible Cable,2 core 1.5,Coil,3997.31,4361.07,9.1,85444900,Active
+P0483,Finolex Armoured Cable 4C x 10,Finolex,Cable,Armoured Cable,4C x 10,Meter,321.34,356.37,10.9,85444900,Active
+P0484,Legrand Switch & Socket 4 Module,Legrand,Accessories,Switch & Socket,4 Module,Piece,373.41,443.24,18.7,85365090,Discontinued
+P0485,Anchor MCB 63A DP,Anchor,Protection,MCB,63A DP,Piece,321.32,394.9,22.9,85362000,Active
+P0486,V-Guard House Wire 6.0 sqmm,V-Guard,Wire,House Wire,6.0 sqmm,Coil,1985.78,2361.09,18.9,85444900,Active
+P0487,Polycab Flexible Cable 3 core 2.5,Polycab,Cable,Flexible Cable,3 core 2.5,Coil,3655.36,4002.62,9.5,85444900,Active
+P0488,Havells House Wire 0.75 sqmm,Havells,Wire,House Wire,0.75 sqmm,Coil,3920.52,4735.99,20.8,85444900,Active
+P0489,Havells Fan BLDC,Havells,Appliance,Fan,BLDC,Piece,3142.75,3482.17,10.8,85044090,Active
+P0490,Polycab Fan 1200mm,Polycab,Appliance,Fan,1200mm,Piece,2281.77,2523.64,10.6,85044090,Active
+P0491,Polycab Armoured Cable 3.5C x 50,Polycab,Cable,Armoured Cable,3.5C x 50,Meter,826.26,953.5,15.4,85444900,Active
+P0492,KEI Flexible Cable 3 core 1.5,KEI,Cable,Flexible Cable,3 core 1.5,Coil,3435.44,3816.77,11.1,85444900,Active
+P0493,Polycab LED Light 9W,Polycab,Lighting,LED Light,9W,Piece,221.63,262.85,18.6,94054090,Active
+P0494,Anchor House Wire 1.0 sqmm,Anchor,Wire,House Wire,1.0 sqmm,Coil,2254.31,2605.98,15.6,85444900,Active
+P0495,Polycab Armoured Cable 4C x 10,Polycab,Cable,Armoured Cable,4C x 10,Meter,153.47,176.03,14.7,85444900,Active
+P0496,Polycab Flexible Cable 3 core 1.5,Polycab,Cable,Flexible Cable,3 core 1.5,Coil,3118.97,3412.15,9.4,85444900,Active
+P0497,KEI House Wire 0.75 sqmm,KEI,Wire,House Wire,0.75 sqmm,Coil,4029.94,4848.02,20.3,85444900,Active
+P0498,Finolex House Wire 2.5 sqmm,Finolex,Wire,House Wire,2.5 sqmm,Coil,1011.77,1209.07,19.5,85444900,Active
+P0499,Polycab Flexible Cable 2 core 2.5,Polycab,Cable,Flexible Cable,2 core 2.5,Coil,2009.54,2262.74,12.6,85444900,Active
+P0500,V-Guard House Wire 4.0 sqmm,V-Guard,Wire,House Wire,4.0 sqmm,Coil,2730.72,3304.17,21.0,85444900,Active
