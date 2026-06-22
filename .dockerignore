@@ -1,0 +1,27 @@
+# Keep the build context small & secret-free
+.git
+.gitignore
+.claude
+
+# Node / build artifacts (frontend is built inside the image)
+**/node_modules
+frontend-react/dist
+
+# Python caches & envs
+__pycache__
+**/__pycache__
+*.py[cod]
+.venv
+venv
+env
+
+# Generated DBs (rebuilt from CSVs during build) & secrets
+*.db
+*.sqlite*
+.env
+
+# Generated audio & docs not needed at runtime
+*.wav
+*.mp3
+project-info.md
+README.md

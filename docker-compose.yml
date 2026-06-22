@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    image: voice-erp-copilot
+    ports:
+      - "8000:8000"
+    environment:
+      # Pass your key from the host shell, or use the .env file below.
+      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - GROQ_MODEL=${GROQ_MODEL:-llama-3.3-70b-versatile}
+      - API_HOST=0.0.0.0
+    env_file:
+      - .env
+    restart: unless-stopped
