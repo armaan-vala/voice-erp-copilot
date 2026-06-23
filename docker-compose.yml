@@ -4,11 +4,15 @@ services:
     image: voice-erp-copilot
     ports:
       - "8000:8000"
+    # NOTE: we intentionally do NOT use `env_file: .env` — that would inject the
+    # developer's local-only voice settings (STT_MODEL=medium, TTS_BACKEND=kokoro)
+    # into the container and override the image's lean defaults (which has small +
+    # edge-tts, NOT medium/kokoro). Instead we read just the values we want from the
+    # project .env via Compose's automatic ${...} interpolation.
     environment:
-      # Pass your key from the host shell, or use the .env file below.
-      - GROQ_API_KEY=${GROQ_API_KEY:-}
+      - GROQ_API_KEY=${GROQ_API_KEY:?set GROQ_API_KEY in a .env file}
       - GROQ_MODEL=${GROQ_MODEL:-llama-3.3-70b-versatile}
       - API_HOST=0.0.0.0
-    env_file:
-      - .env
+      - STT_MODEL=small        # matches the model pre-baked into the image
+      - TTS_BACKEND=edge        # Microsoft neural voices (no torch); needs internet
     restart: unless-stopped
