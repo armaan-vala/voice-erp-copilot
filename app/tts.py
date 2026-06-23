@@ -17,6 +17,10 @@ from app.config import settings  # noqa: F401  (side effect: loads .env into os.
 
 TTS_BACKEND = os.getenv("TTS_BACKEND", "kokoro")   # "kokoro" | "edge"
 
+# Kokoro writes WAV; edge-tts produces MP3. Callers use this to label the audio
+# they stream to the browser so it picks the right MIME type.
+AUDIO_FORMAT = "mp3" if TTS_BACKEND == "edge" else "wav"
+
 # Kokoro Hindi voices: hf_alpha, hf_beta (female), hm_omega, hm_psi (male)
 KOKORO_VOICE = os.getenv("KOKORO_VOICE", "hf_alpha")
 KOKORO_LANG = os.getenv("KOKORO_LANG", "h")        # 'h' = Hindi, 'a' = US English

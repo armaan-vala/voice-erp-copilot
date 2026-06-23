@@ -126,12 +126,12 @@ async def _stream_pipeline(ws: WebSocket, question: str, session_id: str, speak:
 
     if speak and final and final.get("answer"):
         try:
-            from app.tts import speak as tts_speak
-            out = tts_speak(final["answer"], out_path=tempfile.mktemp(suffix=".wav"))
+            from app.tts import speak as tts_speak, AUDIO_FORMAT
+            out = tts_speak(final["answer"], out_path=tempfile.mktemp(suffix="." + AUDIO_FORMAT))
             with open(out, "rb") as f:
                 audio = f.read()
             os.unlink(out)
-            await ws.send_json({"type": "audio", "format": "wav",
+            await ws.send_json({"type": "audio", "format": AUDIO_FORMAT,
                                 "b64": base64.b64encode(audio).decode()})
         except Exception as e:  # noqa: BLE001
             await ws.send_json({"type": "tts_error", "message": str(e)})
